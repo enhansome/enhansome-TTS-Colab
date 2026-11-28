@@ -21,7 +21,7 @@
                 "open_issues": 10,
                 "owner": "rany2",
                 "repo": "edge-tts",
-                "stars": 12661,
+                "stars": 12667,
                 "topics": [
                   "speech-synthesis",
                   "text-to-speech",
@@ -49,8 +49,8 @@
                 "id": 712370652,
                 "language": "Python",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-26T16:07:45Z",
-                "open_issues": 23,
+                "last_commit": "2026-11-28T09:01:21Z",
+                "open_issues": 22,
                 "owner": "idiap",
                 "repo": "coqui-ai-TTS",
                 "stars": 2356,
@@ -78,10 +78,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-04-19T16:00:00Z",
-                "open_issues": 317,
+                "open_issues": 318,
                 "owner": "myshell-ai",
                 "repo": "OpenVoice",
-                "stars": 38345,
+                "stars": 38352,
                 "topics": [
                   "text-to-speech",
                   "tts",
@@ -142,7 +142,7 @@
                 "open_issues": 228,
                 "owner": "hexgrad",
                 "repo": "kokoro",
-                "stars": 10413,
+                "stars": 10438,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -170,7 +170,7 @@
                 "open_issues": 91,
                 "owner": "nari-labs",
                 "repo": "dia",
-                "stars": 19429,
+                "stars": 19432,
                 "topics": [
                   "ai",
                   "open-weight",
@@ -231,10 +231,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-04T18:48:12Z",
-                "open_issues": 387,
+                "open_issues": 388,
                 "owner": "resemble-ai",
                 "repo": "chatterbox",
-                "stars": 28164,
+                "stars": 28177,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -258,11 +258,11 @@
                 "id": 956792596,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-24T22:34:13Z",
-                "open_issues": 72,
+                "last_commit": "2026-11-28T18:56:56Z",
+                "open_issues": 71,
                 "owner": "OHF-Voice",
                 "repo": "piper1-gpl",
-                "stars": 6428,
+                "stars": 6439,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -290,7 +290,7 @@
                 "open_issues": 153,
                 "owner": "KittenML",
                 "repo": "KittenTTS",
-                "stars": 17128,
+                "stars": 17133,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -318,7 +318,7 @@
                 "open_issues": 207,
                 "owner": "microsoft",
                 "repo": "VibeVoice",
-                "stars": 57590,
+                "stars": 57606,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -346,7 +346,7 @@
                 "open_issues": 422,
                 "owner": "index-tts",
                 "repo": "index-tts",
-                "stars": 25322,
+                "stars": 25332,
                 "topics": [
                   "bigvgan",
                   "cross-lingual",
@@ -382,7 +382,7 @@
                 "open_issues": 37,
                 "owner": "neuphonic",
                 "repo": "neutts",
-                "stars": 6348,
+                "stars": 6349,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -442,7 +442,7 @@
                 "open_issues": 131,
                 "owner": "supertone-oss-archive",
                 "repo": "supertonic",
-                "stars": 13763,
+                "stars": 13761,
                 "topics": [
                   "cpp",
                   "csharp",
@@ -551,10 +551,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T14:18:56Z",
-                "open_issues": 77,
+                "open_issues": 78,
                 "owner": "kyutai-labs",
                 "repo": "pocket-tts",
-                "stars": 10426,
+                "stars": 10431,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -569,7 +569,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:07:29.167Z",
+    "last_updated": "2026-11-28T19:02:55.955Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of awesome TTS and voice cloning models to run with Google Colab",
