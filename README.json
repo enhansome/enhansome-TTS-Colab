@@ -17,11 +17,11 @@
                 "id": 366146447,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T13:14:06Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T14:24:27Z",
+                "open_issues": 1,
                 "owner": "rany2",
                 "repo": "edge-tts",
-                "stars": 12682,
+                "stars": 12696,
                 "topics": [
                   "asyncio",
                   "cli",
@@ -55,11 +55,11 @@
                 "id": 712370652,
                 "language": "Python",
                 "license": "MPL-2.0",
-                "last_commit": "2026-11-30T20:46:27Z",
-                "open_issues": 21,
+                "last_commit": "2026-12-01T13:21:11Z",
+                "open_issues": 22,
                 "owner": "idiap",
                 "repo": "coqui-ai-TTS",
-                "stars": 2356,
+                "stars": 2358,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -87,7 +87,7 @@
                 "open_issues": 320,
                 "owner": "myshell-ai",
                 "repo": "OpenVoice",
-                "stars": 38361,
+                "stars": 38368,
                 "topics": [
                   "text-to-speech",
                   "tts",
@@ -117,10 +117,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-12-10T08:28:12Z",
-                "open_issues": 131,
+                "open_issues": 132,
                 "owner": "huggingface",
                 "repo": "parler-tts",
-                "stars": 5599,
+                "stars": 5600,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -145,10 +145,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2025-08-06T22:28:53Z",
-                "open_issues": 229,
+                "open_issues": 231,
                 "owner": "hexgrad",
                 "repo": "kokoro",
-                "stars": 10491,
+                "stars": 10525,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -173,10 +173,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-11-19T21:11:55Z",
-                "open_issues": 93,
+                "open_issues": 91,
                 "owner": "nari-labs",
                 "repo": "dia",
-                "stars": 19432,
+                "stars": 19434,
                 "topics": [
                   "ai",
                   "open-weight",
@@ -208,7 +208,7 @@
                 "open_issues": 34,
                 "owner": "astramind-ai",
                 "repo": "Auralis",
-                "stars": 623,
+                "stars": 624,
                 "topics": [
                   "tts",
                   "tts-serving",
@@ -240,7 +240,7 @@
                 "open_issues": 389,
                 "owner": "resemble-ai",
                 "repo": "chatterbox",
-                "stars": 28279,
+                "stars": 28341,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -264,11 +264,11 @@
                 "id": 956792596,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T20:36:16Z",
-                "open_issues": 74,
+                "last_commit": "2026-12-01T21:50:22Z",
+                "open_issues": 75,
                 "owner": "OHF-Voice",
                 "repo": "piper1-gpl",
-                "stars": 6483,
+                "stars": 6499,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -287,16 +287,16 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Open-source State-of-the-art TTS model which runs on a CPU 😻 ",
+                "description": "Open-source Frontier TTS and ASR 😻 ",
                 "homepage": null,
                 "id": 1032248449,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-19T16:13:20Z",
-                "open_issues": 153,
+                "last_commit": "2026-12-02T08:04:04Z",
+                "open_issues": 154,
                 "owner": "KittenML",
                 "repo": "KittenTTS",
-                "stars": 17149,
+                "stars": 17155,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -321,10 +321,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-08T05:29:29Z",
-                "open_issues": 211,
+                "open_issues": 209,
                 "owner": "microsoft",
                 "repo": "VibeVoice",
-                "stars": 57645,
+                "stars": 57664,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -349,10 +349,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-09-29T16:06:53Z",
-                "open_issues": 424,
+                "open_issues": 422,
                 "owner": "index-tts",
                 "repo": "index-tts",
-                "stars": 25359,
+                "stars": 25382,
                 "topics": [
                   "bigvgan",
                   "cross-lingual",
@@ -416,7 +416,7 @@
                 "open_issues": 126,
                 "owner": "canopyai",
                 "repo": "Orpheus-TTS",
-                "stars": 6418,
+                "stars": 6420,
                 "topics": [
                   "llm",
                   "realtime",
@@ -448,7 +448,7 @@
                 "open_issues": 131,
                 "owner": "supertone-oss-archive",
                 "repo": "supertonic",
-                "stars": 13763,
+                "stars": 13762,
                 "topics": [
                   "cpp",
                   "csharp",
@@ -497,7 +497,7 @@
                 "open_issues": 47,
                 "owner": "zai-org",
                 "repo": "GLM-TTS",
-                "stars": 1072,
+                "stars": 1073,
                 "topics": [
                   "edge-computing",
                   "llm",
@@ -529,7 +529,7 @@
                 "open_issues": 19,
                 "owner": "ekwek1",
                 "repo": "soprano",
-                "stars": 1637,
+                "stars": 1638,
                 "topics": [
                   "text-to-speech",
                   "tts"
@@ -556,11 +556,11 @@
                 "id": 1129863360,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T16:57:17Z",
-                "open_issues": 79,
+                "last_commit": "2026-12-01T16:00:59Z",
+                "open_issues": 80,
                 "owner": "kyutai-labs",
                 "repo": "pocket-tts",
-                "stars": 10463,
+                "stars": 10476,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:28:30.958Z"
@@ -575,7 +575,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T00:13:01.037Z",
+    "last_updated": "2026-12-02T09:16:29.072Z",
     "original_repository_info": {
       "archived": false,
       "description": "Collection of awesome TTS and voice cloning models to run with Google Colab",
